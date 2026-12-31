@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="68" viewBox="0 0 172 68" role="img" aria-label="Open PRs">
+  <defs>
+    <radialGradient id="sky" cx=".5" cy=".7" r=".76">
+      <stop stop-color="#123f41"/><stop offset="1" stop-color="#101429"/>
+    </radialGradient>
+  </defs>
+  <rect width="172" height="68" rx="10" fill="url(#sky)"/>
+  <path fill="#57e6b1" opacity=".22" d="M0 65V40h7v-9h10v15h6V23h8v20h6V33h6v17h7v-8h8v23zM121 65V40h7V30h9v22h7V19h4v-5h2v5h5v16h7V25h10v40z"/>
+  <path fill="#101429" d="M0 78V51h11V41h8v15h8v-7h11v11h8v-5h10v9h60V52h9v7h7V40h9v10h8v-7h9v10h8V38h6v40z"/>
+  <path fill="#57e6b1" d="M14 45h2v3h-2zM14 51h2v2h-2zM30 53h4v2h-4zM135 46h2v4h-2zM152 49h2v3h-2zM8 58h2v2H8zM110 11h2v2h-2zM49 32h2v2h-2zM36 13h2v7h-2zM34 15h6v2h-6zM120 29h2v7h-2zM118 31h6v2h-6z"/>
+  <g transform="translate(67 13) scale(1.2)"><path d="M5 8v17M20 3l-5 5 5 5M16 8h6l4 4v13M2 3h6v6H2zM2 25h6v6H2zM23 25h6v6h-6z" stroke="#57e6b1" stroke-width="2.7" fill="none" stroke-linejoin="round"/></g>
+
+</svg>

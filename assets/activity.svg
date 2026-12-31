@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="32" viewBox="0 0 230 32" role="img" aria-label="GitHub activity">
+  <g fill="#158d83">
+    <path transform="translate(2 4)" fill-rule="evenodd" d="M0 15h4v-4h3V7h3v-5h3v12h3v3h2v-6h3V8h3v3h-2v6h-2v4h-5v-4h-5V9H9v5H7v4H0z"/>
+    <text x="35" y="24" font-family="Trebuchet MS,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">GitHub activity</text>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+name: Update open source contributions
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-oss
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Refresh contributions
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_oss.py
+      - name: Publish changes
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update open source contributions"
+          git push origin HEAD:main

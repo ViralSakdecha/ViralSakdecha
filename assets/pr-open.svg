@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="22" viewBox="0 0 80 22" role="img" aria-label="open">
+  <rect width="80" height="22" rx="6" fill="#123f41"/>
+  <g transform="translate(7 3) scale(.47)"><path d="M5 8v17M20 3l-5 5 5 5M16 8h6l4 4v13M2 3h6v6H2zM2 25h6v6H2zM23 25h6v6h-6z" stroke="#57e6b1" stroke-width="2.7" fill="none" stroke-linejoin="round"/></g>
+  <text x="49" y="15" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#57e6b1">Open</text>
+</svg>

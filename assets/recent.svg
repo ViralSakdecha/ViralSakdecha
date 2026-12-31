@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="26" viewBox="0 0 238 26" role="img" aria-label="Recent pull requests">
+  <path d="M2 6l7 7-7 7m10-14 7 7-7 7" stroke="#b96ab3" fill="none" stroke-width="3"/>
+  <text x="30" y="19" font-family="Consolas,monospace" font-size="16" font-weight="bold" letter-spacing="1" fill="#a16cbf">RECENT PULL REQUESTS</text>
+</svg>

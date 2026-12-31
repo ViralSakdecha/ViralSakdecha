@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="32" viewBox="0 0 196 32" role="img" aria-label="Tech stack">
+  <g fill="#8066d9">
+    <path transform="translate(2 4)" fill-rule="evenodd" d="M0 4h22v17H0z M3 7v11h16V7z M5 8h3v3h3v3H8v3H5v-3h3v-3H5z M12 15h5v2h-5z"/>
+    <text x="35" y="24" font-family="Trebuchet MS,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Tech stack</text>
+  </g>
+</svg>

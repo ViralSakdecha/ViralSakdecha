@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="32" viewBox="0 0 180 32" role="img" aria-label="About me">
+  <g fill="#118cae">
+    <path transform="translate(2 4)" fill-rule="evenodd" d="M2 2h8v2h2v8h-2v2H2v-2H0V4h2z M0 20h2v-3h3v-1h4v1h3v3h2v4H0z"/>
+    <text x="35" y="24" font-family="Trebuchet MS,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">About me</text>
+  </g>
+</svg>

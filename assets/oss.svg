@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="32" viewBox="0 0 350 32" role="img" aria-label="Open source contributions">
+  <g fill="#bc4b92">
+    <path transform="translate(2 4)" fill-rule="evenodd" d="M5 1h5v2h2v5h-2v2H8v8h2v2h4v-4h-2v-2h2v-2h5v2h2v5h-2v2h-2v2H9v-2H5V10H3V8H1V3h4z M5 4v3h3V4z M15 15v3h3v-3z"/>
+    <text x="35" y="24" font-family="Trebuchet MS,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Open source contributions</text>
+  </g>
+</svg>
