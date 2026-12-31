@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="238" height="26" viewBox="0 0 238 26" role="img" aria-label="Recent pull requests">
-  <path d="M2 6l7 7-7 7m10-14 7 7-7 7" stroke="#b96ab3" fill="none" stroke-width="3"/>
-  <text x="30" y="19" font-family="Consolas,monospace" font-size="16" font-weight="bold" letter-spacing="1" fill="#a16cbf">RECENT PULL REQUESTS</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 48" width="800" font-family="Consolas,Menlo,monospace"><style>.t{animation:t 1.2s steps(24) both}@keyframes t{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}.c{animation:b 1.2s steps(2) infinite}@keyframes b{50%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="798" height="46" rx="10" fill="#0d1117" stroke="#30363d"/><text class="t" x="20" y="31" font-size="18" fill="#e6edf3"><tspan fill="#3fb950">$ </tspan>gh pr list --recent<tspan class="c" fill="#3fb950"> _</tspan></text></svg>

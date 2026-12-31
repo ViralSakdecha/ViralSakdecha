@@ -44,6 +44,28 @@ def search():
     raise RuntimeError("Could not retrieve all contributions")
 
 
+def banner(merged, opened, issues, repos):
+    merged, opened = int(merged), int(opened)
+    rows = [("merged", merged, "#3fb950"), ("open", opened, "#2dd4bf"), ("issues", issues, "#e6edf3"), ("repos", repos, "#e6edf3")]
+    cols = "".join(
+        f'<g class="f" style="animation-delay:{i * 0.15}s"><rect x="{24 + i * 190}" y="84" width="182" height="68" rx="8" fill="#161b22" stroke="#30363d"/>'
+        f'<text x="{40 + i * 190}" y="120" font-size="34" font-weight="bold" fill="{c}">{n}</text>'
+        f'<text x="{40 + i * 190}" y="141" font-size="13" fill="#8b949e">{k}</text></g>'
+        for i, (k, n, c) in enumerate(rows))
+    done = round(752 * merged / max(merged + opened, 1))
+    dots = "".join(f'<circle cx="{24 + i * 18}" cy="18" r="5" fill="{c}"/>' for i, c in enumerate(["#ff5f56", "#ffbd2e", "#27c93f"]))
+    (README.parent / "assets" / "oss-summary.svg").write_text(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 208" font-family="Consolas,Menlo,monospace">'
+        '<style>.c{animation:b 1.2s steps(2) infinite}@keyframes b{50%{opacity:0}}.f{animation:f .6s ease-out both}@keyframes f{from{opacity:0;transform:translateY(8px)}}.g{animation:g 1.4s ease-out both;transform-origin:24px 0}@keyframes g{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>'
+        '<rect x="1" y="1" width="798" height="206" rx="10" fill="#0d1117" stroke="#30363d"/>'
+        f'<path d="M1 36H799" stroke="#30363d"/>{dots}'
+        '<text x="776" y="23" font-size="12" text-anchor="end" fill="#8b949e">open-source.log</text>'
+        f'<text x="24" y="70" font-size="15" fill="#e6edf3"><tspan fill="#3fb950">$</tspan> git log --author={USER}<tspan class="c" fill="#3fb950"> _</tspan></text>'
+        f'{cols}<rect x="24" y="184" width="752" height="6" rx="3" fill="#21262d"/>'
+        f'<text x="24" y="174" font-size="12" fill="#8b949e">{merged} of {merged + opened} merged or open PRs have landed</text>'
+        f'<rect class="g" x="24" y="184" width="{done}" height="6" rx="3" fill="#3fb950"/></svg>', encoding="utf-8")
+
+
 def summary(items):
     merged = opened = issues = 0
     repos = set()
@@ -76,17 +98,13 @@ def summary(items):
         return "My first public contributions will appear here."
 
     stats = [
-        ("merged", "Merged PRs", merged),
-        ("open", "Open PRs", opened),
-        ("issues", "Issues opened", issues),
-        ("repos", "Repos", len(repos)),
+        ("merged", "merged", merged),
+        ("open", "open", opened),
+        ("issues", "issues", issues),
+        ("repos", "repos", len(repos)),
     ]
-    cells = [
-        f'<td align="center" valign="top" width="25%"><img src="assets/stat-{key}.svg" '
-        f'alt="" width="172"><br><strong>{count}</strong><br>{label}</td>'
-        for key, label, count in stats
-    ]
-    panel = "\n".join(["<table><tr>", *cells, "</tr></table>"])
+    banner(merged, opened, issues, len(repos))
+    panel = f'<img src="assets/oss-summary.svg" alt="{merged} merged, {opened} open, {issues} issues, {len(repos)} repos" width="100%">'
     if not recent:
         return panel
     return "\n\n".join([panel, "![Recent pull requests](assets/recent.svg)", *recent])

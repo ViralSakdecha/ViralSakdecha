@@ -8,7 +8,7 @@ def get(path):
     with urllib.request.urlopen(req) as r:
         return json.load(r)
 
-def text(x, y, s, size=15, fill="#c9d1d9", extra=""):
+def text(x, y, s, size=15, fill="#8b949e", extra=""):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" {extra}>{escape(s)}</text>'
 
 def card(item):
@@ -20,20 +20,18 @@ def card(item):
         add, rem, files = pr["additions"], pr["deletions"], pr["changed_files"]
         stats = f"+{add}  −{rem}  in {files} file(s)"
         level = 1 + sum(add + rem > limit for limit in (10, 50, 200, 500))
-    out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 170" width="800" font-family="Consolas,monospace">',
-           '<style>.d{animation:p 1.6s steps(2) infinite}@keyframes p{50%{opacity:.3}}</style>',
-           '<rect x="2" y="2" width="796" height="166" fill="#161b2e" stroke="#7c5cff" stroke-width="4"/>',
-           '<rect class="d" x="24" y="24" width="12" height="12" fill="#a371f7"/>',
-           text(48, 36, repo, 20, "#ffffff", 'font-weight="bold"'),
-           text(680, 36, "MERGED", 16, "#a371f7", 'text-anchor="end"'),
-           text(776, 36, stars, 16, "#f2cc60", 'text-anchor="end"'),
+    out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 170" width="800" font-family="Consolas,Menlo,monospace">',
+           '<rect x="2" y="2" width="796" height="166" fill="#0d1117" stroke="#30363d" stroke-width="1" rx="8"/><rect x="2" y="14" width="4" height="142" fill="#3fb950"/>',
+           text(24, 36, repo, 20, "#e6edf3", 'font-weight="bold"'),
+           text(680, 36, "MERGED", 16, "#8b949e", 'text-anchor="end"'),
+           text(776, 36, stars, 16, "#8b949e", 'text-anchor="end"'),
            text(24, 68, textwrap.shorten(item["title"], 85))]
     for i, line in enumerate(textwrap.wrap(item["impact"], 80)[:2]):
-        out.append(text(24, 98 + i * 20, line, 16, "#56d4dd"))
+        out.append(text(24, 98 + i * 20, line, 16, "#8b949e"))
     out.append(text(24, 148, stats, 14, "#8b949e"))
     if level:
         out.append(text(590, 148, ["XS", "S", "M", "L", "XL"][level-1], 14, "#8b949e"))
-        out += [f'<rect x="{626+i*30}" y="136" width="24" height="14" fill="{"#3fb950" if i < level else "#30363d"}"/>' for i in range(5)]
+        out += [f'<rect x="{626+i*30}" y="136" width="24" height="14" fill="{"#3fb950" if i < level else "#21262d"}"/>' for i in range(5)]
     return "".join(out) + "</svg>"
 
 items = json.load(open("oss-impact.json"))

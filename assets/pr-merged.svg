@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="80" height="22" viewBox="0 0 80 22" role="img" aria-label="merged">
-  <rect width="80" height="22" rx="6" fill="#392561"/>
-  <g transform="translate(7 3) scale(.47)"><path d="M5 5v22m0-18c0 11 17 3 17 14 M2 3h6v6H2zM2 25h6v6H2zM19 21h6v6h-6z" stroke="#c59bff" stroke-width="2.7" fill="none" stroke-linejoin="round"/></g>
-  <text x="49" y="15" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#c59bff">Merged</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 22" width="80" font-family="Consolas,Menlo,monospace"><style>.t{animation:t 1.2s steps(24) both}@keyframes t{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}.c{animation:b 1.2s steps(2) infinite}@keyframes b{50%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="78" height="20" rx="10" fill="#0d1117" stroke="#30363d"/><text x="40" y="15" font-size="12" text-anchor="middle" fill="#3fb950">merged</text></svg>

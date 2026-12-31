@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="32" viewBox="0 0 180 32" role="img" aria-label="About me">
-  <g fill="#118cae">
-    <path transform="translate(2 4)" fill-rule="evenodd" d="M2 2h8v2h2v8h-2v2H2v-2H0V4h2z M0 20h2v-3h3v-1h4v1h3v3h2v4H0z"/>
-    <text x="35" y="24" font-family="Trebuchet MS,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">About me</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 48" width="800" font-family="Consolas,Menlo,monospace"><style>.t{animation:t 1.2s steps(24) both}@keyframes t{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}.c{animation:b 1.2s steps(2) infinite}@keyframes b{50%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="798" height="46" rx="10" fill="#0d1117" stroke="#30363d"/><text class="t" x="20" y="31" font-size="18" fill="#e6edf3"><tspan fill="#3fb950">$ </tspan>cat about.md<tspan class="c" fill="#3fb950"> _</tspan></text></svg>

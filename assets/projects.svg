@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="32" viewBox="0 0 150 32" role="img" aria-label="Projects">
-  <g fill="#d07032">
-    <path transform="translate(2 4)" fill-rule="evenodd" d="M0 3h9v3h14v16H0z M2 9h19v-1H2z M2 12v8h19v-8z"/>
-    <text x="35" y="24" font-family="Trebuchet MS,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Projects</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 48" width="800" font-family="Consolas,Menlo,monospace"><style>.t{animation:t 1.2s steps(24) both}@keyframes t{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}.c{animation:b 1.2s steps(2) infinite}@keyframes b{50%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="798" height="46" rx="10" fill="#0d1117" stroke="#30363d"/><text class="t" x="20" y="31" font-size="18" fill="#e6edf3"><tspan fill="#3fb950">$ </tspan>ls projects/<tspan class="c" fill="#3fb950"> _</tspan></text></svg>
