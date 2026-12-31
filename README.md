@@ -46,6 +46,15 @@ I’m also into **PC hardware**, especially airflow and cooling.
 <img src="assets/pr-open.svg" alt="Open" width="80"> **[eslint-plugin-n #607](https://github.com/eslint-community/eslint-plugin-n/pull/607)** · fix(no-process-exit): resolve computed property names
 <!-- OSS:END -->
 
+### Top contributions
+
+<a href="https://github.com/python-pillow/Pillow/pull/11136"><img src="assets/top/1.svg" alt="python-pillow/Pillow: PCX images now save after existing data in a stream instead of crashing." width="100%"></a>
+
+<a href="https://github.com/psf/black/pull/6028"><img src="assets/top/2.svg" alt="psf/black: Colored diffs no longer confuse changed code with file headers." width="100%"></a>
+
+<a href="https://github.com/tortoise/tortoise-orm/pull/2562"><img src="assets/top/3.svg" alt="tortoise/tortoise-orm: Database URLs with IPv6 hosts or @ in SQLite paths stay intact." width="100%"></a>
+
+
 ## ![Projects](assets/projects.svg)
 
 - **[Blood Camp Finder](https://github.com/ViralSakdecha/Blood-Camp-Finder-Final)** · Find nearby blood donation camps and view the details in a Flutter app.

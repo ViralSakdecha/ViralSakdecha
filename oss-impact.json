@@ -1,0 +1,5 @@
+[
+ {"repo":"python-pillow/Pillow","pr":11136,"title":"Fix saving PCX images at a nonzero stream offset","impact":"PCX images now save after existing data in a stream instead of crashing."},
+ {"repo":"psf/black","pr":6028,"title":"Distinguish changed source lines from file headers in colored diffs","impact":"Colored diffs no longer confuse changed code with file headers."},
+ {"repo":"tortoise/tortoise-orm","pr":2562,"title":"Preserve IPv6 hosts and SQLite paths containing @","impact":"Database URLs with IPv6 hosts or @ in SQLite paths stay intact."}
+]
