@@ -22,7 +22,7 @@
 ## ![Open source](assets/oss.svg)
 
 <!-- OSS:START -->
-<img src="assets/oss-summary.svg" alt="5 merged, 11 open, 1 issues, 14 repos" width="100%">
+<img src="assets/oss-summary.svg" alt="5 merged PRs, 11 open PRs, issues opened: 1, repos: 14" width="100%">
 
 ![Recent pull requests](assets/recent.svg)
 
@@ -44,13 +44,13 @@
 <a href="https://github.com/tortoise/tortoise-orm/pull/2562"><img src="assets/top/3.svg" alt="tortoise/tortoise-orm: Database URLs with IPv6 hosts or @ in SQLite paths stay intact." width="100%"></a>
 
 
-## ![Projects](assets/projects.svg)
-
-<a href="https://github.com/ViralSakdecha/Blood-Camp-Finder-Final"><img src="assets/proj-1.svg" alt="Blood Camp Finder: Find nearby blood donation camps and view details in a Flutter app." width="100%"></a>
-
-<a href="https://github.com/ViralSakdecha/Music-Visualizer-CLI"><img src="assets/proj-2.svg" alt="Music Visualizer CLI: Live audio levels, tempo and track details in the Windows terminal." width="100%"></a>
+## ![Featured projects](assets/projects.svg)
 
 <a href="https://github.com/ViralSakdecha/PharmaLens"><img src="assets/proj-3.svg" alt="PharmaLens: My fork of a tool tracking drug recalls and regulatory notices in India." width="100%"></a>
+
+<a href="https://github.com/ViralSakdecha/flux"><img src="assets/proj-2.svg" alt="Flux: Map traffic slowdowns, forecast demand and compare junction layouts." width="100%"></a>
+
+<a href="https://github.com/ViralSakdecha/Blood-Camp-Finder-Final"><img src="assets/proj-1.svg" alt="Blood Camp Finder: Find nearby blood donation camps and view details in a Flutter app." width="100%"></a>
 
 ## ![Activity](assets/activity.svg)
 

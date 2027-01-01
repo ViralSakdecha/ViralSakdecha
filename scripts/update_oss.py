@@ -46,7 +46,12 @@ def search():
 
 def banner(merged, opened, issues, repos):
     merged, opened = int(merged), int(opened)
-    rows = [("merged", merged, "#3fb950"), ("open", opened, "#2dd4bf"), ("issues", issues, "#e6edf3"), ("repos", repos, "#e6edf3")]
+    rows = [
+        ("merged PRs", merged, "#3fb950"),
+        ("open PRs", opened, "#2dd4bf"),
+        ("issues opened", issues, "#e6edf3"),
+        ("repos", repos, "#e6edf3"),
+    ]
     cols = "".join(
         f'<g class="f" style="animation-delay:{i * 0.15}s"><rect x="{24 + i * 190}" y="84" width="182" height="68" rx="8" fill="#161b22" stroke="#30363d"/>'
         f'<text x="{40 + i * 190}" y="120" font-size="34" font-weight="bold" fill="{c}">{n}</text>'
@@ -104,7 +109,7 @@ def summary(items):
         ("repos", "repos", len(repos)),
     ]
     banner(merged, opened, issues, len(repos))
-    panel = f'<img src="assets/oss-summary.svg" alt="{merged} merged, {opened} open, {issues} issues, {len(repos)} repos" width="100%">'
+    panel = f'<img src="assets/oss-summary.svg" alt="{merged} merged PRs, {opened} open PRs, issues opened: {issues}, repos: {len(repos)}" width="100%">'
     if not recent:
         return panel
     return "\n\n".join([panel, "![Recent pull requests](assets/recent.svg)", *recent])
