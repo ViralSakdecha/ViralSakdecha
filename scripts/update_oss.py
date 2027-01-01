@@ -59,7 +59,9 @@ def banner(merged, opened, issues, repos):
         for i, (k, n, c) in enumerate(rows))
     done = round(752 * merged / max(merged + opened, 1))
     dots = "".join(f'<circle cx="{24 + i * 18}" cy="18" r="5" fill="{c}"/>' for i, c in enumerate(["#ff5f56", "#ffbd2e", "#27c93f"]))
-    (README.parent / "assets" / "oss-summary.svg").write_text(
+    assets = README.parent / "assets"
+    output = assets / f"oss-summary-{merged}-{opened}-{issues}-{repos}.svg"
+    output.write_text(
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 208" font-family="Consolas,Menlo,monospace">'
         '<style>.c{animation:b 1.2s steps(2) infinite}@keyframes b{50%{opacity:0}}.f{animation:f .6s ease-out both}@keyframes f{from{opacity:0;transform:translateY(8px)}}.g{animation:g 1.4s ease-out both;transform-origin:24px 0}@keyframes g{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>'
         '<rect x="1" y="1" width="798" height="206" rx="10" fill="#0d1117" stroke="#30363d"/>'
@@ -69,6 +71,12 @@ def banner(merged, opened, issues, repos):
         f'{cols}<rect x="24" y="184" width="752" height="6" rx="3" fill="#21262d"/>'
         f'<text x="24" y="174" font-size="12" fill="#8b949e">{merged} of {merged + opened} merged or open PRs have landed</text>'
         f'<rect class="g" x="24" y="184" width="{done}" height="6" rx="3" fill="#3fb950"/></svg>', encoding="utf-8")
+
+
+    for previous in assets.glob("oss-summary-*.svg"):
+        if previous != output and re.fullmatch(r"oss-summary-\d+-\d+-\d+-\d+\.svg", previous.name):
+            previous.unlink()
+    return output.name
 
 
 def summary(items):
@@ -102,14 +110,8 @@ def summary(items):
     if not repos:
         return "My first public contributions will appear here."
 
-    stats = [
-        ("merged", "merged", merged),
-        ("open", "open", opened),
-        ("issues", "issues", issues),
-        ("repos", "repos", len(repos)),
-    ]
-    banner(merged, opened, issues, len(repos))
-    panel = f'<img src="assets/oss-summary.svg" alt="{merged} merged PRs, {opened} open PRs, issues opened: {issues}, repos: {len(repos)}" width="100%">'
+    filename = banner(merged, opened, issues, len(repos))
+    panel = f'<img src="assets/{filename}" alt="{merged} merged PRs, {opened} open PRs, issues opened: {issues}, repos: {len(repos)}" width="100%">'
     if not recent:
         return panel
     return "\n\n".join([panel, "![Recent pull requests](assets/recent.svg)", *recent])

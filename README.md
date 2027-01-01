@@ -22,7 +22,7 @@
 ## ![Open source](assets/oss.svg)
 
 <!-- OSS:START -->
-<img src="assets/oss-summary.svg" alt="5 merged PRs, 11 open PRs, issues opened: 1, repos: 14" width="100%">
+<img src="assets/oss-summary-5-11-1-14.svg" alt="5 merged PRs, 11 open PRs, issues opened: 1, repos: 14" width="100%">
 
 ![Recent pull requests](assets/recent.svg)
 
