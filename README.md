@@ -22,17 +22,17 @@
 ## ![Open source](assets/oss.svg)
 
 <!-- OSS:START -->
-<img src="assets/oss-summary.svg" alt="4 merged, 8 open, 1 issues, 11 repos" width="100%">
+<img src="assets/oss-summary.svg" alt="5 merged, 11 open, 1 issues, 14 repos" width="100%">
 
 ![Recent pull requests](assets/recent.svg)
 
-<img src="assets/pr-merged.svg" alt="Merged" width="80"> **[tortoise-orm #2562](https://github.com/tortoise/tortoise-orm/pull/2562)** · fix(config): preserve IPv6 hosts and SQLite paths when @ appears after the host
+<img src="assets/pr-open.svg" alt="Open" width="80"> **[supabase #56198](https://github.com/supabase/supabase/pull/56198)** · fix(pg-meta): use IS NULL for null match criteria
 
-<img src="assets/pr-open.svg" alt="Open" width="80"> **[libcloud #2293](https://github.com/apache/libcloud/pull/2293)** · \[Storage\] Stop Aliyun OSS and Atmos downloads from repeating the entire object
+<img src="assets/pr-open.svg" alt="Open" width="80"> **[node-postgres #3922](https://github.com/brianc/node-postgres/pull/3922)** · fix(pg-connection-string): decode reserved characters in Unix socket paths
 
-<img src="assets/pr-open.svg" alt="Open" width="80"> **[echarts #22122](https://github.com/apache/echarts/pull/22122)** · fix(dataset): keep non-decimal zero strings distinct from numeric zero
+<img src="assets/pr-open.svg" alt="Open" width="80"> **[tortoise-orm #2580](https://github.com/tortoise/tortoise-orm/pull/2580)** · fix(migrations): preserve infinite and NaN field defaults
 
-<img src="assets/pr-open.svg" alt="Open" width="80"> **[eslint-plugin-n #607](https://github.com/eslint-community/eslint-plugin-n/pull/607)** · fix(no-process-exit): resolve computed property names
+<img src="assets/pr-open.svg" alt="Open" width="80"> **[rq #2732](https://github.com/rq/rq/pull/2732)** · Honor custom serializers that evaluate to False
 <!-- OSS:END -->
 
 **Top contributions**
